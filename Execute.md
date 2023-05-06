@@ -1,4 +1,3 @@
-Welcome to the Executor wiki!
 RED="\e[31m"
 BLUE="\e[32m"
 ENDCOLOR="\e[0m"
